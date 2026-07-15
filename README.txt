@@ -1,18 +1,25 @@
-# Courtney's Wellness Journal
+WELLNESS JOURNEY — UPDATED APP
 
-## Upload to GitHub Pages
+Changes included:
+- App renamed to Wellness Journey
+- Four blank, editable nutrition goals for every individual day
+- Each day's nutrition goals and checkboxes save separately
+- Existing journal data is preserved because the same browser storage is used
+- Service-worker cache updated so installed versions can receive the update
 
-1. Open your `wellness-journal` repository.
-2. Delete the old `index.html`.
-3. Upload **all files and folders from this package**:
-   - `index.html`
-   - `styles.css`
-   - `app.js`
-   - `manifest.webmanifest`
-   - `service-worker.js`
-   - the `icons` folder
-4. Commit the changes.
-5. GitHub Pages will update automatically in about 1–2 minutes.
-6. Open the site in Safari and use **Share → Add to Home Screen**.
+HOW TO UPDATE GITHUB
 
-Important: upload the files themselves, not the outer `courtney-wellness-app` folder.
+1. Download and unzip wellness-journey-app.zip.
+2. Open your courtney-wellness-app repository on GitHub.
+3. Upload these updated files from inside the folder:
+   - index.html
+   - app.js
+   - manifest.webmanifest
+   - service-worker.js
+4. You do not need to replace styles.css or the icon files for this update.
+5. When GitHub asks, choose to replace/overwrite the files and commit the changes.
+6. Wait about 1–2 minutes.
+7. On your iPhone, fully close the Wellness app and open it again.
+8. If the old version still appears, open the website in Safari and refresh it, then close and reopen the Home Screen app.
+
+The nutrition fields will appear as four blank writing boxes beside checkboxes.

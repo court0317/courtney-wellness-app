@@ -1,6 +1,6 @@
 {
-  "name": "Courtney's Wellness Journal",
-  "short_name": "Wellness",
+  "name": "Wellness Journey",
+  "short_name": "Wellness Journey",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#fff8fa",
