@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4a7b8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>Courtney's Wellness Journal</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div>
+        <h1>♡ Courtney's wellness journal ♡</h1>
+        <p id="greeting">One healthy choice at a time.</p>
+      </div>
+      <button id="installBtn" class="btn hidden">Install app</button>
+    </header>
+
+    <nav class="tabs">
+      <button data-page="home" class="active">Home</button>
+      <button data-page="daily">Daily log</button>
+      <button data-page="progress">Progress</button>
+      <button data-page="photos">Photos</button>
+      <button data-page="settings">Settings</button>
+    </nav>
+
+    <main>
+      <section id="home" class="page active"></section>
+      <section id="daily" class="page"></section>
+      <section id="progress" class="page"></section>
+      <section id="photos" class="page"></section>
+      <section id="settings" class="page"></section>
+    </main>
+
+    <div id="toast" class="toast">Saved ✓</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
